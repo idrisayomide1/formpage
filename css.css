@@ -1,0 +1,57 @@
+a:link{
+    color: rgb(59, 97, 122);
+}
+a:hover{
+    color: rgb(27, 106, 170);
+    font-size: 1.1em;
+}
+a:active{
+    color: rgb(88, 88, 167);
+    font-size: 1.1em;
+}
+a:visited{
+    color: rgb(168, 161, 161);
+}
+
+li:hover{
+    background-color: rgb(190, 190, 20);
+}
+
+body{
+    min-height: 800px;
+    border: 8px solid black;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+    .box{
+        flex-shrink: 1;
+    }
+#box-1{
+    margin-right: auto;
+}
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: flex center;
+    height: 200px;
+    width: 200px;
+    background-color: rgb(98, 73, 240);
+    font-size: 40px;
+
+    animation-duration: 3s;
+    animation-name: spin;
+    animation-timing-function: ease-in-out;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate-reverse;
+    animation-fill-mode: forwards;
+}
+@keyframes spin{
+
+}  
+    fade-in{
+        animation: fade-in 2s ease-in-out
+    }
